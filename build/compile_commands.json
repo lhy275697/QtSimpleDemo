@@ -1,0 +1,14 @@
+[
+{
+  "directory": "E:/QtSimpleDemo/build",
+  "command": "E:\\dev-tools\\compilers\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/MyQtApp.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\MyQtApp.dir\\MyQtApp_autogen\\mocs_compilation.cpp.obj -c E:\\QtSimpleDemo\\build\\MyQtApp_autogen\\mocs_compilation.cpp",
+  "file": "E:/QtSimpleDemo/build/MyQtApp_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "E:/QtSimpleDemo/build",
+  "command": "E:\\dev-tools\\compilers\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/MyQtApp.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\MyQtApp.dir\\main.cpp.obj -c E:\\QtSimpleDemo\\main.cpp",
+  "file": "E:/QtSimpleDemo/main.cpp",
+  "output": "CMakeFiles/MyQtApp.dir/main.cpp.obj"
+}
+]
