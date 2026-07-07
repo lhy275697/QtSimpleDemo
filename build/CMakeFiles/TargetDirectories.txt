@@ -1,6 +1,0 @@
-E:/QtSimpleDemo/build/CMakeFiles/MyQtApp.dir
-E:/QtSimpleDemo/build/CMakeFiles/run.dir
-E:/QtSimpleDemo/build/CMakeFiles/edit_cache.dir
-E:/QtSimpleDemo/build/CMakeFiles/rebuild_cache.dir
-E:/QtSimpleDemo/build/CMakeFiles/MyQtApp_autogen_timestamp_deps.dir
-E:/QtSimpleDemo/build/CMakeFiles/MyQtApp_autogen.dir

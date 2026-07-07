@@ -1,0 +1,15 @@
+# 构建目录
+build/
+
+# CMake 缓存
+.cache/
+
+# 编译产物
+*.exe
+*.dll
+*.obj
+*.a
+*.o
+
+# IDE 无关文件
+*.user
