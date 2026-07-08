@@ -1,6 +1,6 @@
 {
     "code-runner.executorMap": {
-        "cpp": "$env:PATH='E:\\dev-tools\\compilers\\msys64\\mingw64\\bin;E:\\dev-tools\\compilers\\msys64\\usr\\bin;E:\\dev-tools\\frameworks\\qt\\Tools\\CMake_64\\bin;' + $env:PATH; if (-not (Test-Path build)) { New-Item -ItemType Directory -Force -Path build | Out-Null }; cd build; cmake -G \"MinGW Makefiles\" ..; cmake --build . --target run;"
+        "cpp": "$env:PATH='E:\\environment\\compilers\\msys64\\mingw64\\bin;E:\\environment\\compilers\\msys64\\usr\\bin;E:\\environment\\frameworks\\qt\\Tools\\CMake_64\\bin;' + $env:PATH; if (-not (Test-Path build)) { New-Item -ItemType Directory -Force -Path build | Out-Null }; cd build; cmake -G \"MinGW Makefiles\" ..; cmake --build . --target run;"
     },
     "code-runner.clearPreviousOutput": true,
     "code-runner.terminalRoot": "",

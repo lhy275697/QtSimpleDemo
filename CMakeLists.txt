@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-set(QT_BASE_DIR "E:/dev-tools/frameworks/qt/6.11.1")
+set(QT_BASE_DIR "E:/environment/frameworks/qt/6.11.1")
 if(EXISTS "${QT_BASE_DIR}/mingw_64")
     set(CMAKE_PREFIX_PATH "${QT_BASE_DIR}/mingw_64")
     get_filename_component(QT_VER "${QT_BASE_DIR}" NAME)

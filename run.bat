@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set PATH=E:\dev-tools\compilers\msys64\mingw64\bin;E:\dev-tools\compilers\msys64\usr\bin;E:\dev-tools\frameworks\qt\Tools\CMake_64\bin;%PATH%
+set PATH=E:\environment\compilers\msys64\mingw64\bin;E:\environment\compilers\msys64\usr\bin;E:\environment\frameworks\qt\Tools\CMake_64\bin;%PATH%
 
 cd /d "%~dp0"
 
