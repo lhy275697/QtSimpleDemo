@@ -1,0 +1,1 @@
+Build end-to-end by double-clicking `run.bat`, which prepends MSYS2 mingw64 and CMake to PATH, configures with `-G "MinGW Makefiles"`, then invokes the CMake `run` target (which calls `windeployqt` and launches the exe). Qt must be installed at the path hard-coded in `CMakeLists.txt`; otherwise CMake fails immediately.

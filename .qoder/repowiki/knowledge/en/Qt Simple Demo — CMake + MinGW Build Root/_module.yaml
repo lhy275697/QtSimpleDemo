@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: ""
+title: Qt Simple Demo — CMake + MinGW Build Root
+scope:
+    - .gitignore
+    - run.bat
+    - CMakeLists.txt
+    - main.cpp
+source_files: []
+depends_on: []
+related_to: []

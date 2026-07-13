@@ -19,8 +19,8 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Core Gui Widgets)
-find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core Gui Widgets)
+find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Core Gui Widgets Sql)
+find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core Gui Widgets Sql)
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
 
@@ -36,6 +36,7 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
     Qt${QT_VERSION_MAJOR}::Core
     Qt${QT_VERSION_MAJOR}::Gui
     Qt${QT_VERSION_MAJOR}::Widgets
+    Qt${QT_VERSION_MAJOR}::Sql
 )
 
 find_program(WINDEPLOYQT windeployqt
@@ -55,3 +56,9 @@ add_custom_target(run
     DEPENDS ${PROJECT_NAME}
     COMMENT "Deploy and run ${PROJECT_NAME}"
 )
+# CMakeLists.txt 是 CMake 构建系统的配置文件，告诉编译器：
+#
+# 1. 使用什么编程语言（C++）
+# 2. 需要链接哪些 Qt 库（Core、Gui、Widgets）
+# 3. 如何找到 Qt 的安装位置
+# 4. 输出文件放在哪里

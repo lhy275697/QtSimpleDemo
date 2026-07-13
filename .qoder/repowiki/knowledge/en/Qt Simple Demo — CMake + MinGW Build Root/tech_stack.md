@@ -1,0 +1,1 @@
+C++17 with Qt 6 Core/Gui/Widgets, built via CMake 3.16+ targeting MinGW Makefiles; deployment relies on the `windeployqt` tool shipped with Qt.

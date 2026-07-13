@@ -1,0 +1,2 @@
+- All comments in source files are written in Chinese, interleaved inline with code.
+- Windows-specific paths for compilers and Qt are kept as absolute literals in both `CMakeLists.txt` and `run.bat` rather than being parameterized.

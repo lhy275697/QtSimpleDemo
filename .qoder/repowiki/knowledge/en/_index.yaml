@@ -1,0 +1,19 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: en-US
+branch: main
+nodes_managed: true
+exported_at: "2026-07-10T03:20:10Z"
+modules:
+    "":
+        dir_name: Qt Simple Demo — CMake + MinGW Build Root
+        title: Qt Simple Demo — CMake + MinGW Build Root
+        scope:
+            - .gitignore
+            - run.bat
+            - CMakeLists.txt
+            - main.cpp
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

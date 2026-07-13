@@ -1,0 +1,1 @@
+Top-level CMake project that builds a minimal Qt Widgets application (a single empty window) using MinGW and windeployqt on Windows.
